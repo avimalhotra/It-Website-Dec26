@@ -67,12 +67,40 @@ main h2+p{color: var(--black); font-size: 28px; font-weight: 700; }
 .about p:nth-of-type(2){ font-size: 14px; line-height: 25px; opacity: 0.6; margin: 2rem 0 3rem;}
 .about ul{ font-size: 14px; font-weight: 500; line-height: 4rem; }
 
+.reviews{ padding: 10rem 0; text-align: center;}
+.shadow{ box-shadow: 0 0 10px #0000001a; padding: 6rem 6.5rem 0; border-radius: 5px; margin-top: 4rem;}
+.ratings{ margin: 2rem 0 0 0; font-size: 20px;}
+.star{ color: var(--star);}
+.starf{ color: var(--starf);}
+.reviews p{ font-size: 14px;}
+.reviews img{ transform: translateY(34px);}
+.reviews .profile{ margin-top: 54px; }
+.reviews h3{ font-size: 16px; font-weight: 600;}
+.reviews h3+p{ font-size: 14px;}
+
+.project-details{ margin: 0 14.5rem 0 6rem;}
+.project-details p:nth-of-type(2),.project-details p:nth-of-type(3){ font-size: 14px; margin: 3rem 0;}
+.project-details a{ display: inline-block; width: 214px; line-height: 51px; background: var(--blue); color: var(--white); border-radius: 5px; text-align: center;}
+
+.team{ margin-top: 10rem; }
+.team section{ box-shadow: 0 0 10px #0000001a; padding: 10px 10px 65px 10px; text-align: center; border-radius: 5px; margin-top: 4rem;}
+.team section img{ border-radius: 5px;}
+.team section h3{ font-size: 24px; font-weight: 600; margin: 2rem 0 .5rem; }
+.team section p{ font-size: 14px; }
+.social{ margin-top: 4rem;}
+.social ul{ list-style: none; padding: 0; display: flex; justify-content: center; gap: 5rem;}
+.social a{ display: block; width: 50px; line-height: 46px; border-radius: 50%; color: var(--blue); border: 2px solid; font-size: 20px;}
+.social a:hover{ background: var(--blue); color: var(--white); }
+section:hover{ outline: 2px solid var(--blue);}
+
 .wrap-3{ background: var(--blue); color: var(--white); padding: 6rem 0;}
 
 
 
 @media screen and (max-width:1279px){
      .services section{ padding: 2rem 3rem 2rem 1.5rem; }
+     .shadow{ padding: 3rem 3.5rem 0;}
+     .project-details{ margin: 0 4.5rem 0 2rem;}
 }
 
 @media screen and (max-width:980px){
@@ -80,8 +108,10 @@ main h2+p{color: var(--black); font-size: 28px; font-weight: 700; }
      .col-t-4{ grid-column: span 4; }
      .col-t-6{ grid-column: span 6; }
      .col-t-12{ grid-column: span 12; }
-      .col-t-order-b{ order: -1;}
+     .col-t-order-b{ order: -1;}
      header nav ul{ gap: 0 1.5rem;}
+     .shadow{ padding: 3rem 1.5rem 0;}
+     .social ul{ gap: 2rem; }
 }
 
 @media screen and (max-width:767px){
@@ -91,6 +121,7 @@ main h2+p{color: var(--black); font-size: 28px; font-weight: 700; }
      .col-m-12{ grid-column: span 12; }
      .col-m-order-b{ order: -1;}
      header nav{ display: none;}
+     .social ul{ gap: 1rem; }
 }
 
 @media screen and (max-width:460px){
@@ -98,4 +129,5 @@ main h2+p{color: var(--black); font-size: 28px; font-weight: 700; }
      .col-p-4{ grid-column: span 4; }
      .col-p-6{ grid-column: span 6; }
      .col-p-12{ grid-column: span 12; }
+     .social ul{ gap: 3rem; }
 }
