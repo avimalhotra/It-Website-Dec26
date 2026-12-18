@@ -28,6 +28,7 @@ body{
 .col-6{ grid-column: span 6; }
 
 .flex{ display: flex; }
+.fwrap{ flex-wrap: wrap; }
 .justify-center{ justify-content: center;}
 .justify-end{ justify-content: end;}
 .justify-spacebet{ justify-content:space-between;}
@@ -35,6 +36,7 @@ body{
 .img-resp{ max-width: 100%; height: auto;}
 .float-right{ float: right;}
 .text-center{ text-align: center;}
+.g20{ gap: 2rem;}
 /* layout */
 
 .wrap-1{ background: url(../img/bg.svg) no-repeat left top/cover; color: var(--white);}
@@ -91,10 +93,15 @@ main h2+p{color: var(--black); font-size: 28px; font-weight: 700; }
 .social ul{ list-style: none; padding: 0; display: flex; justify-content: center; gap: 5rem;}
 .social a{ display: block; width: 50px; line-height: 46px; border-radius: 50%; color: var(--blue); border: 2px solid; font-size: 20px;}
 .social a:hover{ background: var(--blue); color: var(--white); }
-section:hover{ outline: 2px solid var(--blue);}
+.team section:hover{ outline: 2px solid var(--blue);}
+
 
 .wrap-3{ background: var(--blue); color: var(--white); padding: 6rem 0;}
-
+.ftop ul{ list-style: none; padding: 0;}
+.ftop  a{ color: var(--white); line-height: 4rem;}
+.ftop h3{ color: var(--tgray); margin-bottom: 23px;}
+.fbottom{ margin-top: 4rem; color: var(--tgray);}
+.f1{ max-width: 290px;}
 
 
 @media screen and (max-width:1279px){
@@ -112,6 +119,7 @@ section:hover{ outline: 2px solid var(--blue);}
      header nav ul{ gap: 0 1.5rem;}
      .shadow{ padding: 3rem 1.5rem 0;}
      .social ul{ gap: 2rem; }
+     .f1{ max-width: 100%; flex: 1 0 100% }
 }
 
 @media screen and (max-width:767px){
@@ -122,6 +130,7 @@ section:hover{ outline: 2px solid var(--blue);}
      .col-m-order-b{ order: -1;}
      header nav{ display: none;}
      .social ul{ gap: 1rem; }
+     .fbottom .flex{ flex-direction: column;}
 }
 
 @media screen and (max-width:460px){
